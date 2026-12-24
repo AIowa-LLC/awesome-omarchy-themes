@@ -36,6 +36,7 @@ Revert to a stock theme at any time with `omarchy theme set <stock-theme-name>`.
 
 | Theme | Mode | Identity |
 | --- | --- | --- |
+| [`everettian`](themes/everettian/) | dark | Periwinkle and mint on near-black violet, with Japan at night from orbit. |
 | [`hermes-bloodline`](themes/hermes-bloodline/) | dark | Deep black, bone white, arterial red - brutalist premium editorial. |
 | [`hermtang`](themes/hermtang/) | dark | Black-plum, lavender, hot magenta - cyberpunk street culture. |
 | [`nous-noir`](themes/nous-noir/) | dark | Ink black, graphite, bone white - museum-noir near-monochrome. |
